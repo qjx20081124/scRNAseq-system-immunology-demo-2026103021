@@ -1,11 +1,11 @@
-# 推送前把下面的 @<your-github-username> 替换为你的实际 GitHub 用户名
+# 推送前把下面的 @qjx20081124 替换为你的实际 GitHub 用户名
 # 用户名在登录后页面右上角头像菜单处可见，不要填写邮箱
 
 # 默认审查人
-*                       @<your-github-username>
+*                       @qjx20081124
 
 # 分析脚本必须由负责人审查
-/scripts/               @<your-github-username>
+/scripts/               @qjx20081124
 
 # CI 与仓库治理文件
-/.github/               @<your-github-username>
+/.github/               @qjx20081124
