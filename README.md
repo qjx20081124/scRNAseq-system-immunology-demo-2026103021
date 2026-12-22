@@ -145,4 +145,4 @@ figures/figure1/UMAP_celltype.pdf
 - 作者：全峻熙
 - 学号：2026103021
 - 单位：暨南大学
-- 邮箱：quanjunxi@stu.jnu.edu.cn
+- 邮箱：your_email@jnu.edu.cn（占位，推送前替换为本人常用邮箱）
