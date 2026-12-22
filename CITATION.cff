@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "scRNAseq-system-immunology-demo-2026103021"
+abstract: "A reproducible Seurat-based scRNA-seq analysis workflow for medical omics and systems immunology, including quality control, clustering, marker gene analysis and preliminary immune cell annotation."
+type: software
+authors:
+  - family-names: "Quan"
+    given-names: "Junxi"
+    affiliation: "Jinan University"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+keywords:
+  - single-cell RNA-seq
+  - Seurat
+  - systems immunology
+  - medical omics
+  - reproducible research
+repository-code: "https://github.com/QuanJunxi/scRNAseq-system-immunology-demo-2026103021"

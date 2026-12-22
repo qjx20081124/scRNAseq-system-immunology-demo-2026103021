@@ -1,0 +1,21 @@
+# 统一换行符，避免 Windows / macOS / Linux 协作时产生整文件 diff
+* text=auto eol=lf
+
+# 代码与文本
+*.R       text eol=lf
+*.Rmd     text eol=lf
+*.md      text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.csv     text eol=lf
+
+# 二进制文件不做换行符转换
+*.pdf     binary
+*.png     binary
+*.jpg     binary
+*.rds     binary
+*.h5      binary
+*.gz      binary
+
+# 若必须跟踪大对象，启用 Git LFS（本仓库默认不跟踪）
+# *.rds   filter=lfs diff=lfs merge=lfs -text
