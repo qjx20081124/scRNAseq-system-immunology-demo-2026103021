@@ -48,3 +48,6 @@ results/tmp/
 figures/tmp/
 *.log
 # 本地推送辅助脚本，不入库
+
+# 本地推送辅助脚本，不入库
+一键推送.bat
