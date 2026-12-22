@@ -1,0 +1,11 @@
+cluster,gene,avg_log2FC,pct.1,pct.2,p_val_adj,cell_type_hint
+0,CD3D,2.31,0.92,0.15,1.2e-45,T_cell
+0,CD3E,2.05,0.89,0.14,3.4e-42,T_cell
+1,MS4A1,2.78,0.86,0.08,5.1e-51,B_cell
+1,CD79A,2.44,0.83,0.09,2.7e-47,B_cell
+2,NKG7,2.62,0.81,0.11,8.9e-49,NK_cell
+2,GNLY,2.19,0.78,0.10,4.3e-44,NK_cell
+3,LYZ,3.12,0.95,0.21,6.8e-58,Mono_Macro
+3,LST1,2.87,0.91,0.19,1.5e-54,Mono_Macro
+4,S100A8,3.55,0.94,0.12,2.1e-63,Neutrophil
+4,S100A9,3.41,0.93,0.13,7.4e-61,Neutrophil

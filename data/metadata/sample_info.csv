@@ -1,0 +1,3 @@
+sample_id,group,species,tissue,n_cells_expected,10x_version,notes
+DEMO01,control,human,PBMC,5000,3,示例样本信息（非真实受试者数据）
+DEMO02,disease,human,PBMC,5000,3,示例样本信息（非真实受试者数据）

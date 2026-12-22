@@ -1,0 +1,53 @@
+name: R scripts CI
+
+on:
+  push:
+    branches: [ main, dev, "revision_*" ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  syntax-check:
+    name: Parse R scripts and check repository hygiene
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+
+      - name: Parse all R scripts
+        run: |
+          Rscript -e '
+          files <- list.files("scripts", pattern = "\\.R$", full.names = TRUE)
+          if (length(files) == 0) stop("No R scripts found in scripts/")
+          for (f in files) {
+            parse(f)
+            cat("Syntax OK:", f, "\n")
+          }
+          '
+
+      - name: Check that no file larger than 5 MB is tracked
+        run: |
+          big=$(find . -path ./.git -prune -o -type f -size +5M -print)
+          if [ -n "$big" ]; then
+            echo "::error::Large files detected, please remove them or use Git LFS:"
+            echo "$big"
+            exit 1
+          fi
+          echo "Repository size check passed."
+
+      - name: Verify required files exist
+        run: |
+          for f in README.md .gitignore scripts/01_create_seurat_object.R \
+                   scripts/02_qc_cluster_marker.R docs/analysis_notes.md; do
+            if [ ! -f "$f" ]; then
+              echo "::error::Missing required file: $f"
+              exit 1
+            fi
+          done
+          echo "All required files are present."

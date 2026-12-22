@@ -1,0 +1,8 @@
+# 默认审查人
+*                       @QuanJunxi
+
+# 分析脚本必须由负责人审查
+/scripts/               @QuanJunxi
+
+# CI 与仓库治理文件
+/.github/               @QuanJunxi
