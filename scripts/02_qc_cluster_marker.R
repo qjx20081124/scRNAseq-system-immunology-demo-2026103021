@@ -49,7 +49,7 @@ seu <- subset(
   subset =
     nFeature_RNA > 200 &
     nFeature_RNA < 6000 &
-    percent.mt < 15
+    percent.mt < 10
 )
 
 # 4. Normalize data
@@ -79,7 +79,7 @@ seu <- FindNeighbors(
 
 seu <- FindClusters(
   seu,
-  resolution = 0.5
+  resolution = 0.8
 )
 
 # 9. UMAP
